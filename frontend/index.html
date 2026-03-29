@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Grievance Portal Login</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script src="js/app.js" defer></script>
+</head>
+
+<body class="bg-gradient">
+
+<div class="container vh-100 d-flex justify-content-center align-items-center">
+  <div class="login-wrapper shadow-lg p-4">
+
+    <h2 class="text-center fw-bold mb-2">
+      <i class="fa-solid fa-scale-balanced"></i> Grievance Portal
+    </h2>
+    <p class="text-center text-muted mb-4">Select your role to continue</p>
+
+    <div class="d-flex justify-content-between mb-4">
+      <div class="role-card" id="role-user" onclick="setRole('user')">
+        <i class="fa-solid fa-user"></i>
+        <p>User</p>
+      </div>
+
+      <div class="role-card" id="role-admin" onclick="setRole('admin')">
+        <i class="fa-solid fa-user-shield"></i>
+        <p>Admin</p>
+      </div>
+
+      <div class="role-card" id="role-dept" onclick="setRole('dept')">
+        <i class="fa-solid fa-building"></i>
+        <p>Department</p>
+      </div>
+    </div>
+
+    <input id="user" class="form-control mb-2" placeholder="Enter username">
+    <input id="pass" type="password" class="form-control mb-3" placeholder="Enter password">
+
+    <button class="btn btn-primary w-100" onclick="login()">Login</button>
+    <p class="text-center mt-3">
+      New User? <a href="register.html">Register here</a>
+    </p>
+
+  </div>
+</div>
+
+</body>
+</html>
